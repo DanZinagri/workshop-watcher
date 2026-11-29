@@ -1,8 +1,8 @@
 {
   "collectionId": "3751562522",
   "initialized": true,
-  "updatedAt": "2026-11-28T05:52:58.613Z",
-  "count": 287,
+  "updatedAt": "2026-11-29T07:08:58.022Z",
+  "count": 288,
   "items": {
     "1447140290": "OgreStack",
     "1665403571": "Elite Bionics Framework",
@@ -274,6 +274,7 @@
     "3829780171": "HD Fairy Xenotype Wings",
     "3830172755": "Ancient Amorphous Threat - LEO Delayed Start Fix",
     "3830608248": "VPE - Ravager Reimagined",
+    "3830973373": "Era Appropriate Threats",
     "3831009845": "Ability AI",
     "3831980540": "Leviathans - Pacing Manager Patch",
     "3832260439": "Big and Small - Unique Weapons",

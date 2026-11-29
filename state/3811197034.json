@@ -1,7 +1,7 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-11-27T23:17:41.091Z",
+  "updatedAt": "2026-11-29T07:08:59.944Z",
   "count": 906,
   "items": {
     "728314182": "RT Fuse",
@@ -97,7 +97,6 @@
     "2497907804": "Flickable Storage",
     "2515048728": "Ignore Idle Guests",
     "2554407161": "Allow Altars in Throneroom",
-    "2554423472": "Ignorance Is Bliss",
     "2556397158": "Art on Neolithic Weapons",
     "2558042766": "Realistic Rooms Rewritten",
     "2561617361": "Custom Ritual Framework",
@@ -874,6 +873,7 @@
     "3829638797": "Dynamic Spacefarer Policy",
     "3830054994": "[LFS] UI Rethemed - Architect",
     "3830774158": "[LFS] UI Rethemed - History",
+    "3830973373": "Era Appropriate Threats",
     "3831009845": "Ability AI",
     "3831602102": "[LFS] UI Rethemed - Animals",
     "3832293718": "[DG]More Door Variants",
