@@ -1,7 +1,7 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-11-30T17:20:23.521Z",
+  "updatedAt": "2026-12-01T00:45:36.808Z",
   "count": 905,
   "items": {
     "728314182": "RT Fuse",
@@ -425,7 +425,6 @@
     "3400513584": "Pawn Notes",
     "3400608063": "Social Experience from Trade",
     "3407965871": "Room Quality Colors",
-    "3408065390": "Chronos Pointer - Schedule Menu Enhancement",
     "3408965272": "Concerts For All",
     "3414187030": "World Tech Level",
     "3414709459": "VFE-tribals: Add cornerstone points",
@@ -718,7 +717,6 @@
     "3740700588": "Modern Social Tab",
     "3740901200": "Clay Bulk Stonecutting",
     "3741230540": "Gene Source Tooltips",
-    "3742689571": "Sleek Work Schedule Tab",
     "3743959668": "Designations Tooltip",
     "3744201621": "True RPG Inventory",
     "3744208438": "True RPG Backpacks",
@@ -905,9 +903,11 @@
     "3841677765": "Progression: Vehicles",
     "3842457773": "Time Since Save",
     "3844147232": "Resource Readout+",
+    "3844746798": "[LFS] UI Rethemed - Schedule",
     "3845069288": "Passable Void Monolith",
     "3846930513": "Big and Small - Taur Riding",
     "3847790828": "[LFS] UI Rethemed - Colonist Portrait",
-    "3847973873": "Show Me Gif"
+    "3847973873": "Show Me Gif",
+    "3848833161": "Hatshots"
   }
 }
