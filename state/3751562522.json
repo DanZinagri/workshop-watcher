@@ -1,8 +1,8 @@
 {
   "collectionId": "3751562522",
   "initialized": true,
-  "updatedAt": "2026-11-30T17:25:23.833Z",
-  "count": 288,
+  "updatedAt": "2026-12-01T16:41:19.643Z",
+  "count": 287,
   "items": {
     "1447140290": "OgreStack",
     "1665403571": "Elite Bionics Framework",
@@ -290,7 +290,6 @@
     "3840043127": "[OPEN BETA] These Are Our People",
     "3841240775": "Lazarus Mechanisation",
     "3845069288": "Passable Void Monolith",
-    "3846930513": "Big and Small - Taur Riding",
-    "3847790828": "[LFS] UI Rethemed - Colonist Portrait"
+    "3846930513": "Big and Small - Taur Riding"
   }
 }
