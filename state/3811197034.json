@@ -1,8 +1,8 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-01T00:45:36.808Z",
-  "count": 905,
+  "updatedAt": "2026-12-01T01:50:36.931Z",
+  "count": 906,
   "items": {
     "728314182": "RT Fuse",
     "730936602": "Achtung!",
@@ -902,6 +902,7 @@
     "3841676471": "Progression: Waste",
     "3841677765": "Progression: Vehicles",
     "3842457773": "Time Since Save",
+    "3843116764": "Stash Search",
     "3844147232": "Resource Readout+",
     "3844746798": "[LFS] UI Rethemed - Schedule",
     "3845069288": "Passable Void Monolith",
