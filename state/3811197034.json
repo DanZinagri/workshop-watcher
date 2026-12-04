@@ -1,8 +1,8 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-03T01:37:39.490Z",
-  "count": 902,
+  "updatedAt": "2026-12-04T13:34:24.911Z",
+  "count": 903,
   "items": {
     "728314182": "RT Fuse",
     "730936602": "Achtung!",
@@ -905,6 +905,7 @@
     "3846930513": "Big and Small - Taur Riding",
     "3847790828": "[LFS] UI Rethemed - Colonist Portrait",
     "3847973873": "Show Me Gif",
-    "3848833161": "Hatshots"
+    "3848833161": "Hatshots",
+    "3850550231": "Vanilla Ranching Expanded"
   }
 }
