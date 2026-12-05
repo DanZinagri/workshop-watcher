@@ -1,8 +1,8 @@
 {
   "collectionId": "3688460510",
   "initialized": true,
-  "updatedAt": "2026-12-05T00:39:49.291Z",
-  "count": 251,
+  "updatedAt": "2026-12-05T03:29:50.024Z",
+  "count": 252,
   "items": {
     "725949967": "Rimsenal - Hair pack",
     "1100547661": "Roppoi hair",
@@ -254,6 +254,7 @@
     "3845579824": "Scattered Stones - Adaptive Storage Fix",
     "3847022757": "Morton's Styles Frigid",
     "3849284863": "Cute Chicks and Hatchlings",
-    "3850358035": "Weathering"
+    "3850358035": "Weathering",
+    "3850563963": "[LFS] UI Rethemed - Loading Screen"
   }
 }
