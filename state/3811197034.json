@@ -1,7 +1,7 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-05T20:05:26.697Z",
+  "updatedAt": "2026-12-06T06:45:46.896Z",
   "count": 899,
   "items": {
     "728314182": "RT Fuse",
@@ -198,7 +198,6 @@
     "2889112010": "[1001] Unofficial Vanilla Outposts Expanded Expanded: Trading (Continued)",
     "2889151469": "Scrollable Inspect Panes",
     "2889440091": "Bad Can Be Good (Continued)",
-    "2890920739": "BetterInfoCard",
     "2891225472": "Drop FX",
     "2892125637": "No Disabled Factions In Quests",
     "2893432492": "[FSF] FrozenSnowFox Tweaks",
@@ -894,6 +893,7 @@
     "3841677765": "Progression: Vehicles",
     "3842457773": "Time Since Save",
     "3843116764": "Stash Search",
+    "3843294270": "[LFS] UI Rethemed - Info Card",
     "3844147232": "Resource Readout+",
     "3844746798": "[LFS] UI Rethemed - Schedule",
     "3845069288": "Passable Void Monolith",
