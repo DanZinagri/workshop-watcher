@@ -1,8 +1,8 @@
 {
   "collectionId": "3751557821",
   "initialized": true,
-  "updatedAt": "2026-12-03T01:37:36.980Z",
-  "count": 121,
+  "updatedAt": "2026-12-07T08:21:58.519Z",
+  "count": 122,
   "items": {
     "858744731": "Reverse Commands",
     "935982361": "Better Workbench Management",
@@ -123,6 +123,7 @@
     "3794287961": "Korg facial animations",
     "3796688140": "Rim is Ready",
     "3821528132": "[ADOPTED] Stubbly Facial Hair",
+    "3822248591": "Hozen Facial Animation",
     "3827953715": "CAI 5000 Performance Fix (1.7)",
     "3833016652": "SQUISHY Ranged"
   }
