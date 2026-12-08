@@ -1,8 +1,8 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-08T01:17:38.771Z",
-  "count": 898,
+  "updatedAt": "2026-12-08T01:47:38.326Z",
+  "count": 899,
   "items": {
     "728314182": "RT Fuse",
     "730936602": "Achtung!",
@@ -901,6 +901,7 @@
     "3847973873": "Show Me Gif",
     "3848833161": "Hatshots",
     "3850550231": "Vanilla Ranching Expanded",
-    "3852278467": "[LFS] UI Rethemed - Assign"
+    "3852278467": "[LFS] UI Rethemed - Assign",
+    "3852393592": "Nice Plants Menu - Medieval Overhaul Compatibility Patch"
   }
 }
