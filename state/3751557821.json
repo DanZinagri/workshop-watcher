@@ -1,8 +1,8 @@
 {
   "collectionId": "3751557821",
   "initialized": true,
-  "updatedAt": "2026-12-08T14:43:16.352Z",
-  "count": 121,
+  "updatedAt": "2026-12-08T14:48:15.590Z",
+  "count": 122,
   "items": {
     "858744731": "Reverse Commands",
     "935982361": "Better Workbench Management",
@@ -124,6 +124,7 @@
     "3821528132": "[ADOPTED] Stubbly Facial Hair",
     "3822248591": "Hozen Facial Animation",
     "3827953715": "CAI 5000 Performance Fix (1.7)",
-    "3833016652": "SQUISHY Ranged"
+    "3833016652": "SQUISHY Ranged",
+    "3852894179": "Holsters - Hide When Washing (DBH Patch)"
   }
 }
