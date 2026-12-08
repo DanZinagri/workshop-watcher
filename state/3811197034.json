@@ -1,8 +1,8 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-08T01:47:38.326Z",
-  "count": 899,
+  "updatedAt": "2026-12-08T14:43:18.710Z",
+  "count": 900,
   "items": {
     "728314182": "RT Fuse",
     "730936602": "Achtung!",
@@ -867,6 +867,7 @@
     "3834172773": "[LFS] UI Rethemed - Ideology",
     "3834396059": "AASB2: Underground Ore x3",
     "3834465412": "Bulk Stonecutting - Keep Progress",
+    "3834741337": "Pause other settlements simulation [Continued]",
     "3834876866": "Medieval Overhaul - Timber Keep Progress",
     "3834891951": "Visual Progression Framework",
     "3834892583": "Visual Progression: Meals",
