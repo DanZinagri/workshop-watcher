@@ -1,8 +1,8 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-09T00:10:42.295Z",
-  "count": 901,
+  "updatedAt": "2026-12-09T01:35:41.268Z",
+  "count": 900,
   "items": {
     "728314182": "RT Fuse",
     "730936602": "Achtung!",
@@ -595,7 +595,6 @@
     "3615540204": "Chimera Creation (Continued)",
     "3617583630": "Faction Display Fix",
     "3617867097": "Psilocap Genes",
-    "3618480405": "No Modlist on Loading",
     "3620311179": "Development Keybinds",
     "3621282829": "Don't Mix Cosmetic Genes",
     "3621628559": "Unlimited Preferred Names",
