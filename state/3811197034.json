@@ -1,8 +1,8 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-11T13:23:26.259Z",
-  "count": 901,
+  "updatedAt": "2026-12-12T05:24:24.862Z",
+  "count": 900,
   "items": {
     "728314182": "RT Fuse",
     "730936602": "Achtung!",
@@ -655,7 +655,6 @@
     "3677511885": "VPE - Veincaster",
     "3678214467": "Skipdoor Menu",
     "3684119183": "Even Storage",
-    "3685058533": "Nice Plants Menu",
     "3686618980": "Perspective Shift",
     "3686924415": "Vanilla Furniture Expanded - Factory",
     "3687039048": "No Factory Floor Requirement",
@@ -901,9 +900,9 @@
     "3850181130": "Maker Record",
     "3850550231": "Vanilla Ranching Expanded",
     "3852278467": "[LFS] UI Rethemed - Assign",
-    "3852393592": "Nice Plants Menu - Medieval Overhaul Compatibility Patch",
     "3853282348": "Z Search Menu Interaction",
     "3853842975": "[LFS] UI Rethemed - Saves",
-    "3854071532": "VFE Classical - Senator Portrait Fix"
+    "3854071532": "VFE Classical - Senator Portrait Fix",
+    "3854696459": "[LFS] UI Rethemed - Plants"
   }
 }
