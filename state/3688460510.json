@@ -1,8 +1,8 @@
 {
   "collectionId": "3688460510",
   "initialized": true,
-  "updatedAt": "2026-12-14T04:01:41.259Z",
-  "count": 254,
+  "updatedAt": "2026-12-15T20:13:41.869Z",
+  "count": 255,
   "items": {
     "725949967": "Rimsenal - Hair pack",
     "1100547661": "Roppoi hair",
@@ -257,6 +257,7 @@
     "3849284863": "Cute Chicks and Hatchlings",
     "3850358035": "Weathering",
     "3850563963": "[LFS] UI Rethemed - Loading Screen",
-    "3852896023": "Small Authoritarian Shelf"
+    "3852896023": "Small Authoritarian Shelf",
+    "3856260861": "Upscaled - Vanilla Weapons"
   }
 }

@@ -1,8 +1,8 @@
 {
   "collectionId": "3751562522",
   "initialized": true,
-  "updatedAt": "2026-12-15T05:08:01.483Z",
-  "count": 270,
+  "updatedAt": "2026-12-15T20:13:39.340Z",
+  "count": 271,
   "items": {
     "1100547661": "Roppoi hair",
     "1447140290": "OgreStack",
@@ -273,6 +273,7 @@
     "3841240775": "Lazarus Mechanisation",
     "3845069288": "Passable Void Monolith",
     "3846655054": "Unknown item 3846655054",
-    "3846930513": "Big and Small - Taur Riding"
+    "3846930513": "Big and Small - Taur Riding",
+    "3856260861": "Upscaled - Vanilla Weapons"
   }
 }
