@@ -1,8 +1,8 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-17T07:25:04.339Z",
-  "count": 900,
+  "updatedAt": "2026-12-17T22:25:37.733Z",
+  "count": 901,
   "items": {
     "728314182": "RT Fuse",
     "730936602": "Achtung!",
@@ -903,6 +903,7 @@
     "3855264675": "Cornerstone Points in Scenario Editor",
     "3856171598": "No Plate Stacking: One Meal Per Tile",
     "3856674104": "[LFS] UI Rethemed - Research",
-    "3856951698": "Startup Mod Manager"
+    "3856951698": "Startup Mod Manager",
+    "3857740303": "Era Influenced Quest Rewards"
   }
 }
