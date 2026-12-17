@@ -1,7 +1,7 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-16T18:04:35.251Z",
+  "updatedAt": "2026-12-17T07:25:04.339Z",
   "count": 900,
   "items": {
     "728314182": "RT Fuse",
@@ -42,6 +42,7 @@
     "1722398508": "Dubs Break Mod",
     "1729446857": "Mortar Accuracy",
     "1742151109": "Quick Stockpile Creation",
+    "1751884355": "Trait Rarity Colors",
     "1778821244": "Non uno Pinata (don't drop items)",
     "1814100216": "Go Explore!",
     "1820501433": "Nurse Job",
@@ -76,7 +77,6 @@
     "2202185773": "Smarter Construction",
     "2221387317": "BetterWeight",
     "2240524945": "Settlement Descriptions",
-    "2244594116": "RimTraits - Vanilla Trait Colors",
     "2255432128": "VFME - Caravan Packs!",
     "2260055393": "[Kit] Just A Flesh Wound",
     "2260097569": "ReGrowth 2",
