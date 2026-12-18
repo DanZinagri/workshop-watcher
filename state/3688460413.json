@@ -1,8 +1,8 @@
 {
   "collectionId": "3688460413",
   "initialized": true,
-  "updatedAt": "2026-12-18T10:51:30.077Z",
-  "count": 569,
+  "updatedAt": "2026-12-18T10:56:30.515Z",
+  "count": 571,
   "items": {
     "937759575": "Fahrenheit and Celsius",
     "1055485938": "Megafauna",
@@ -195,6 +195,7 @@
     "3266721359": "Lanterns (Continued)",
     "3268214925": "Mahjong Table",
     "3270214529": "Progression: Warrants",
+    "3273137819": "HE-Ford Crown Victoria Police Interceptor '99",
     "3273371966": "Vanilla Arsenal",
     "3274067876": "HE-Ford F350 Ambulance '90",
     "3281446276": "HE-Ford B700 Bus '87",
@@ -572,6 +573,7 @@
     "3850946049": "Vanilla Ranching Expanded - More Livestock Feratypes",
     "3852011963": "Warcasket Rework",
     "3852869737": "Cybranian - Ideology Biomes",
-    "3853053398": "Lean-To"
+    "3853053398": "Lean-To",
+    "3857525458": "Seeba's Vaults Expanded"
   }
 }
