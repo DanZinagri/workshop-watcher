@@ -1,8 +1,8 @@
 {
   "collectionId": "3751562522",
   "initialized": true,
-  "updatedAt": "2026-12-17T07:25:01.582Z",
-  "count": 272,
+  "updatedAt": "2026-12-20T13:49:52.426Z",
+  "count": 273,
   "items": {
     "1100547661": "Roppoi hair",
     "1447140290": "OgreStack",
@@ -275,6 +275,7 @@
     "3845069288": "Passable Void Monolith",
     "3846655054": "Unknown item 3846655054",
     "3846930513": "Big and Small - Taur Riding",
-    "3856260861": "Upscaled - Vanilla Weapons"
+    "3856260861": "Upscaled - Vanilla Weapons",
+    "3859692572": "Facial Animation - Tattoo Fit"
   }
 }
