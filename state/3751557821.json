@@ -1,8 +1,8 @@
 {
   "collectionId": "3751557821",
   "initialized": true,
-  "updatedAt": "2026-12-17T07:25:00.027Z",
-  "count": 123,
+  "updatedAt": "2026-12-22T12:22:38.903Z",
+  "count": 122,
   "items": {
     "858744731": "Reverse Commands",
     "935982361": "Better Workbench Management",
@@ -125,7 +125,6 @@
     "3822248591": "Hozen Facial Animation",
     "3827953715": "CAI 5000 Performance Fix (1.7)",
     "3833016652": "SQUISHY Ranged",
-    "3852312543": "Cybranian - Anomaly Janus Mask",
     "3852894179": "Holsters - Hide When Washing (DBH Patch)"
   }
 }
