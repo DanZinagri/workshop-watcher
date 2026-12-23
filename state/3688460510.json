@@ -1,8 +1,8 @@
 {
   "collectionId": "3688460510",
   "initialized": true,
-  "updatedAt": "2026-12-15T20:58:41.274Z",
-  "count": 254,
+  "updatedAt": "2026-12-23T20:20:07.909Z",
+  "count": 255,
   "items": {
     "725949967": "Rimsenal - Hair pack",
     "1100547661": "Roppoi hair",
@@ -257,6 +257,7 @@
     "3850358035": "Weathering",
     "3850563963": "[LFS] UI Rethemed - Loading Screen",
     "3852896023": "Small Authoritarian Shelf",
-    "3856260861": "Upscaled - Vanilla Weapons"
+    "3856260861": "Upscaled - Vanilla Weapons",
+    "3860039201": "Natural World"
   }
 }
