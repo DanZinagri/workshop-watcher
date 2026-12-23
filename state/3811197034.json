@@ -1,7 +1,7 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-21T10:51:02.985Z",
+  "updatedAt": "2026-12-23T17:45:08.474Z",
   "count": 900,
   "items": {
     "728314182": "RT Fuse",
@@ -702,7 +702,6 @@
     "3744418945": "Save Storyteller Settings",
     "3744475229": "更好的开发者模式/BetterDevMode",
     "3745014294": "Remove Colonies Limit",
-    "3745137736": "Modern Psycasts UI",
     "3745223377": "Tile Filter",
     "3745745819": "In Memoriam",
     "3746091680": "Can I Reinstall This?",
@@ -903,6 +902,7 @@
     "3857514251": "Cherry Picker",
     "3857557025": "Driveby",
     "3857740303": "Era Influenced Quest Rewards",
-    "3859692572": "Facial Animation - Tattoo Fit"
+    "3859692572": "Facial Animation - Tattoo Fit",
+    "3861624222": "[LFS] UI Rethemed - Psycasts"
   }
 }
