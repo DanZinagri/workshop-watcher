@@ -1,8 +1,8 @@
 {
   "collectionId": "3688460413",
   "initialized": true,
-  "updatedAt": "2026-12-23T19:50:19.214Z",
-  "count": 572,
+  "updatedAt": "2026-12-24T02:05:25.610Z",
+  "count": 573,
   "items": {
     "937759575": "Fahrenheit and Celsius",
     "1055485938": "Megafauna",
@@ -575,6 +575,7 @@
     "3853053398": "Lean-To",
     "3857525458": "Seeba's Vaults Expanded",
     "3858725860": "Wall Nutrient Paste Dripper",
-    "3860333074": "Psion Xenotype"
+    "3860333074": "Psion Xenotype",
+    "3861825968": "Gene Data Center"
   }
 }
