@@ -1,8 +1,8 @@
 {
   "collectionId": "3688460510",
   "initialized": true,
-  "updatedAt": "2026-12-23T20:20:07.909Z",
-  "count": 255,
+  "updatedAt": "2026-12-24T19:16:31.987Z",
+  "count": 256,
   "items": {
     "725949967": "Rimsenal - Hair pack",
     "1100547661": "Roppoi hair",
@@ -258,6 +258,7 @@
     "3850563963": "[LFS] UI Rethemed - Loading Screen",
     "3852896023": "Small Authoritarian Shelf",
     "3856260861": "Upscaled - Vanilla Weapons",
-    "3860039201": "Natural World"
+    "3860039201": "Natural World",
+    "3862445453": "Immersive Filter - Odyssey Gravship Fix"
   }
 }
