@@ -1,8 +1,8 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-23T20:10:07.206Z",
-  "count": 903,
+  "updatedAt": "2026-12-25T23:53:05.488Z",
+  "count": 907,
   "items": {
     "728314182": "RT Fuse",
     "730936602": "Achtung!",
@@ -906,6 +906,10 @@
     "3857557025": "Driveby",
     "3857740303": "Era Influenced Quest Rewards",
     "3859692572": "Facial Animation - Tattoo Fit",
-    "3861624222": "[LFS] UI Rethemed - Psycasts"
+    "3861589277": "Trait Library",
+    "3861624222": "[LFS] UI Rethemed - Psycasts",
+    "3862212878": "Library Core",
+    "3862213263": "Backstory Library",
+    "3862755772": "Event Library"
   }
 }
