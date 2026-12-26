@@ -1,8 +1,8 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-25T23:58:05.456Z",
-  "count": 908,
+  "updatedAt": "2026-12-26T21:54:21.629Z",
+  "count": 910,
   "items": {
     "728314182": "RT Fuse",
     "730936602": "Achtung!",
@@ -911,6 +911,8 @@
     "3862212878": "Library Core",
     "3862213263": "Backstory Library",
     "3862334260": "Gene Library",
-    "3862755772": "Event Library"
+    "3862755772": "Event Library",
+    "3863212564": "Quest Library",
+    "3863642469": "Ideology Library"
   }
 }
