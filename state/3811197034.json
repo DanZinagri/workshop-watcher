@@ -1,8 +1,8 @@
 {
   "collectionId": "3811197034",
   "initialized": true,
-  "updatedAt": "2026-12-26T21:54:21.629Z",
-  "count": 910,
+  "updatedAt": "2026-12-27T18:40:41.363Z",
+  "count": 911,
   "items": {
     "728314182": "RT Fuse",
     "730936602": "Achtung!",
@@ -913,6 +913,7 @@
     "3862334260": "Gene Library",
     "3862755772": "Event Library",
     "3863212564": "Quest Library",
-    "3863642469": "Ideology Library"
+    "3863642469": "Ideology Library",
+    "3864299640": "[LFS] UI Rethemed - Gizmos"
   }
 }
