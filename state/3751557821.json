@@ -1,8 +1,8 @@
 {
   "collectionId": "3751557821",
   "initialized": true,
-  "updatedAt": "2026-12-27T23:19:31.510Z",
-  "count": 124,
+  "updatedAt": "2027-01-01T02:14:44.837Z",
+  "count": 125,
   "items": {
     "858744731": "Reverse Commands",
     "935982361": "Better Workbench Management",
@@ -127,6 +127,7 @@
     "3822248591": "Hozen Facial Animation",
     "3827953715": "CAI 5000 Performance Fix (1.7)",
     "3833016652": "SQUISHY Ranged",
-    "3852894179": "Holsters - Hide When Washing (DBH Patch)"
+    "3852894179": "Holsters - Hide When Washing (DBH Patch)",
+    "3867587770": "Holsters — Movement Sync Patch Fixed"
   }
 }
